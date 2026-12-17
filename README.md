@@ -64,8 +64,8 @@ For a first run, use a temporary directory containing copied files. Do not test 
 Requires Python 3.11+.
 
 ```bash
-git clone https://github.com/yourclouddude/python-safe-file-organizer.git
-cd python-safe-file-organizer
+git clone https://github.com/vaibhavsaaol-hub/Safe-File-Organizerr.git
+cd Safe-File-Organizerr.git
 python -m venv .venv
 pip install -r requirements-dev.txt
 pip install -e .
@@ -248,13 +248,5 @@ For implementation details, see [`docs/design.md`](docs/design.md). For common i
 ---
 
 <div align="center">
-
-### YourCloudDude
-
-**Build automation that is useful because it is understandable—and safer because its failure modes are explicit.**
-
-[![Website](https://img.shields.io/badge/yourclouddude.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yourclouddude.com/)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=105&section=footer&color=0:FCC624,50:06B6D4,100:3776AB" alt="footer" />
 
 </div>

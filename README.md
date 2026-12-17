@@ -10,9 +10,6 @@
 
 **A file organizer built around a safer automation rule: decide what should happen before changing the filesystem.**
 
-[![Profile](https://img.shields.io/badge/←_YourCloudDude_Profile-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/yourclouddude)
-[![Website](https://img.shields.io/badge/Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://yourclouddude.com/)
-
 </div>
 
 ---
